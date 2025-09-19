@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form</title>
+</head>
+<body>
+  <h1 align="center">CodingGita Feedback Form</h1>
+  <h3 align="center">We value your feedback. Please fill out this form to help us improve.</h3>
+
+  <form action="#" method="POST">
+  
+    <fieldset>
+      <legend><b>Personal Information</b></legend>
+      <table cellpadding="8">
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td><input type="text" id="name" name="name" required></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" id="email" name="email" required></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend><b>Course Feedback</b></legend>
+      <table cellpadding="8">
+        <tr>
+          <td><label for="product">Course:</label></td>
+          <td>
+            <select name="product" id="product">
+              <option value="MERN Stack Course">MERN Stack Course</option>
+              <option value="DSA Bootcamp">DSA Bootcamp</option>
+              <option value="Web Development Bootcamp">Web Development Bootcamp</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Star Rating:</td>
+          <td>
+            <input type="radio" id="1" name="rating" value="1">1
+            <input type="radio" id="2" name="rating" value="2">2
+            <input type="radio" id="3" name="rating" value="3">3
+            <input type="radio" id="4" name="rating" value="4">4
+            <input type="radio" id="5" name="rating" value="5">5
+          </td>
+        </tr>
+        <tr>
+          <td>Areas to Improve:</td>
+          <td>
+            <input type="checkbox" name="improve" value="content">Content Quality<br>
+            <input type="checkbox" name="improve" value="method">Teaching Method<br>
+            <input type="checkbox" name="improve" value="support">Support & Guidance<br>
+            <input type="checkbox" name="improve" value="overall">Overall Experience
+          </td>
+        </tr>
+        <tr>
+          <td><label for="feedback">Your Feedback:</label></td>
+          <td><textarea id="feedback" name="feedback" rows="4" cols="40" required></textarea></td>
+        </tr>
+        <tr>
+          <td><label for="range">Satisfaction Level:</label></td>
+          <td><input type="range" id="range" name="range" min="1" max="5"></td>
+        </tr>
+        <tr>
+          <td>Would you recommend us?</td>
+          <td>
+            <input type="radio" id="yes" name="recommend" value="yes">Yes
+            <input type="radio" id="no" name="recommend" value="no">No
+          </td>
+        </tr>
+        <tr>
+          <td><label for="date">Date of Feedback:</label></td>
+          <td><input type="date" id="date" name="date" required></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <br>
+    <div align="center">
+      <button type="reset">Reset</button>
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</body>
+</html>
